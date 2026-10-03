@@ -1,0 +1,66 @@
+/* TimeGPSCam screenshot layouts. */
+.app-hero__content,
+.app-hero__visual {
+  min-width: 0;
+}
+
+.timegpscam-screen {
+  width: 100%;
+  height: auto;
+  border: 6px solid #171717;
+  border-radius: 32px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.16);
+}
+
+.app-hero__visual .timegpscam-screen {
+  width: min(100%, 300px);
+}
+
+.timegpscam-screens {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.timegpscam-screens figure {
+  min-width: 0;
+  text-align: center;
+}
+
+.timegpscam-screens .timegpscam-screen {
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.timegpscam-screens figcaption {
+  margin: var(--space-4) auto 0;
+  max-width: 280px;
+}
+
+.timegpscam-screens h3 {
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.timegpscam-screens p {
+  margin-top: var(--space-1);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-text-sub);
+}
+
+@media (max-width: 768px) {
+  .app-hero__visual {
+    order: 0;
+  }
+
+  .app-hero__visual .timegpscam-screen {
+    width: min(100%, 240px);
+  }
+
+  .timegpscam-screens {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
