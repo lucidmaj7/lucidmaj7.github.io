@@ -50,7 +50,7 @@
       element.href = 'images/' + language + '/' + element.dataset.openScreen + '.jpg';
     });
     document.querySelectorAll('[data-privacy]').forEach(function (element) {
-      element.href = language === 'ko' ? 'privacy.html' : 'privacy-en.html';
+      element.href = language === 'ko' ? 'privacy.html' : 'privacy-' + language + '.html';
     });
     selector.value = language;
     const url = new URL(window.location.href);

@@ -6,12 +6,35 @@
   <meta name="description" content="Flowcast의 생리·증상·메모 기록, 기기 내 저장, 위젯, 광고 서비스와 개인정보 선택권을 안내합니다.">
   <title>개인정보처리방침 — Flowcast</title>
   <link rel="canonical" href="https://lucidmaj7.github.io/flowcast/privacy.html">
+  <link rel="alternate" hreflang="ko" href="https://lucidmaj7.github.io/flowcast/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://lucidmaj7.github.io/flowcast/privacy-en.html">
+  <link rel="alternate" hreflang="ja" href="https://lucidmaj7.github.io/flowcast/privacy-ja.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lucidmaj7.github.io/flowcast/privacy-zh-Hans.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://lucidmaj7.github.io/flowcast/privacy-zh-Hant.html">
+  <link rel="alternate" hreflang="x-default" href="https://lucidmaj7.github.io/flowcast/privacy-en.html">
   <link rel="icon" type="image/png" href="images/icon.png">
   <link rel="stylesheet" href="../css/components.css">
   <link rel="stylesheet" href="flowcast.css">
+  <script src="privacy.js" defer></script>
 </head>
 <body>
-  <header><nav class="site-nav flowcast-nav" aria-label="Flowcast"><div class="site-nav__inner"><a class="flowcast-brand" href="index.html?lang=ko"><img src="images/icon.png" alt="" width="36" height="36"><span>Flowcast</span></a><a class="site-nav__link" href="privacy-en.html" lang="en">English</a></div></nav></header>
+  <header>
+    <nav class="site-nav flowcast-nav" aria-label="Flowcast">
+      <div class="site-nav__inner">
+        <a class="flowcast-brand" href="index.html?lang=ko"><img src="images/icon.png" alt="" width="36" height="36"><span>Flowcast</span></a>
+        <label class="language-picker">
+          <span class="sr-only">언어 선택</span>
+          <select id="policy-language" name="language">
+              <option value="privacy.html" lang="ko" selected>한국어</option>
+              <option value="privacy-en.html" lang="en">English</option>
+              <option value="privacy-ja.html" lang="ja">日本語</option>
+              <option value="privacy-zh-Hans.html" lang="zh-Hans">简体中文</option>
+              <option value="privacy-zh-Hant.html" lang="zh-Hant">繁體中文</option>
+          </select>
+        </label>
+      </div>
+    </nav>
+  </header>
   <main class="policy">
     <p class="eyebrow">Flowcast</p>
     <h1>개인정보처리방침</h1>

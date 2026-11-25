@@ -80,4 +80,19 @@
     <lastmod>2026-11-25</lastmod>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://lucidmaj7.github.io/flowcast/privacy-ja.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lucidmaj7.github.io/flowcast/privacy-zh-Hans.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lucidmaj7.github.io/flowcast/privacy-zh-Hant.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>
