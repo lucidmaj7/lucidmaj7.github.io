@@ -52,6 +52,9 @@
     document.querySelectorAll('[data-privacy]').forEach(function (element) {
       element.href = language === 'ko' ? 'privacy.html' : 'privacy-' + language + '.html';
     });
+    document.querySelectorAll('[data-contact]').forEach(function (element) {
+      element.href = language === 'ko' ? 'contact.html' : 'contact-' + language + '.html';
+    });
     selector.value = language;
     const url = new URL(window.location.href);
     url.searchParams.set('lang', language);
