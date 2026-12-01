@@ -52,9 +52,10 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
 .hero-copy h1 em { color: var(--flowcast-pink); font-style: normal; }
 .hero-description { margin-top: 28px; color: var(--color-text-sub); font-size: 1.125rem; max-width: 32em; word-break: keep-all; }
 .hero-actions { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; margin-top: 32px; }
+.hero-actions .text-link { margin-top: 0; }
 .flowcast-button { display: inline-flex; justify-content: center; align-items: center; min-height: 52px; padding: 12px 26px; border-radius: 100px; background: var(--color-text); color: #fff; font-weight: 650; transition: background .2s; }
 .flowcast-button:hover { background: var(--flowcast-pink); }
-.release-label, .compatibility { font-size: .9rem; color: var(--color-text-sub); }
+.compatibility { font-size: .9rem; color: var(--color-text-sub); }
 .compatibility { margin-top: 21px; }
 .hero-visual { min-width: 0; }
 .hero-stage { position: relative; width: 100%; max-width: 455px; aspect-ratio: 455 / 665; margin-inline: auto; }
